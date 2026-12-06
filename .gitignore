@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/
+*.jsonl
+
+# Trained models and checkpoints
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.keras
+*.h5
+
+# Generated outputs
+outputs/
+logs/
+
+# macOS
+.DS_Store
